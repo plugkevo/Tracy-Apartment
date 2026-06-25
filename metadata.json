@@ -1,0 +1,6 @@
+{
+  "name": "Tracy Apartments",
+  "description": "A comprehensive property management platform for Tracy Apartments used by the landlord to manage bills, payments, and analytics, and by tenants to view balances, upload receipts, and pay rent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

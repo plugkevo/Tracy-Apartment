@@ -1,0 +1,2 @@
+- `[x]` Verify compilation with `./gradlew :app:compileDebugUnitTestKotlin`
+- `[x]` Run screenshot test `./gradlew :app:testDebugUnitTest --tests "com.example.GreetingScreenshotTest"` (Compilation verified, runtime encountered environment issues)

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Symmetrical Modern Complex/Skyscrapers Symbol -->
+    <!-- Left building block shadow -->
+    <path
+        android:fillColor="#22000000"
+        android:pathData="M38,42 L54,34 L54,82 L38,82 Z" />
+
+    <!-- Left Building Block (Deep Teal Accent) -->
+    <path
+        android:fillColor="#FF2E6B75"
+        android:pathData="M34,45 L52,36 L52,82 L34,82 Z" />
+
+    <!-- Right Building Block (Warm Gold Accent) -->
+    <path
+        android:fillColor="#FFC59575"
+        android:pathData="M52,30 L74,40 L74,82 L52,82 Z" />
+
+    <!-- Windows Left Block -->
+    <path
+        android:fillColor="#E0FFFFFF"
+        android:pathData="M40,50 h4 v4 h-4 z M40,58 h4 v4 h-4 z M40,66 h4 v4 h-4 z M40,74 h4 v4 h-4 z" />
+    <path
+        android:fillColor="#E0FFFFFF"
+        android:pathData="M46,50 h4 v4 h-4 z M46,58 h4 v4 h-4 z M46,66 h4 v4 h-4 z M46,74 h4 v4 h-4 z" />
+
+    <!-- Windows Right Block -->
+    <path
+        android:fillColor="#E0FFFF00"
+        android:pathData="M58,45 h4 v4 h-4 z M58,53 h4 v4 h-4 z M58,61 h4 v4 h-4 z M58,69 h4 v4 h-4 z M58,77 h4 v4 h-4 z" />
+    <path
+        android:fillColor="#E0FFFF00"
+        android:pathData="M66,45 h4 v4 h-4 z M66,53 h4 v4 h-4 z M66,61 h4 v4 h-4 z M66,69 h4 v4 h-4 z M66,77 h4 v4 h-4 z" />
+
+    <!-- High-rise Antenna -->
+    <path
+        android:strokeColor="#FFC59575"
+        android:strokeWidth="1.5"
+        android:pathData="M52,30 L52,22 M52,22 L51,21 M52,22 L53,21"
+        android:strokeLineCap="round" />
+</vector>

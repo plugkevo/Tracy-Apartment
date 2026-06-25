@@ -1,0 +1,180 @@
+{
+  "project_info": {
+    "project_number": "20925324301",
+    "firebase_url": "https://african-shipping-default-rtdb.firebaseio.com",
+    "project_id": "african-shipping",
+    "storage_bucket": "african-shipping.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:20925324301:android:fe6ed9f65cefb40343c944",
+        "android_client_info": {
+          "package_name": "com.example"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "20925324301-pibcrfbe1bpe472h0b8llge8rocddgpi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAj0p3C9PmZKMRZkvK7YgCgx7I9ZlXhBA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "20925324301-pibcrfbe1bpe472h0b8llge8rocddgpi.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:20925324301:android:33de480b8299b5a743c944",
+        "android_client_info": {
+          "package_name": "com.example.africanshipping25"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "20925324301-86umjbu3rjsd1d9n7isjv6f91vpfr2fk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.africanshipping25",
+            "certificate_hash": "88e8209d978de414cf3ef9dde6386e188454a7b8"
+          }
+        },
+        {
+          "client_id": "20925324301-pibcrfbe1bpe472h0b8llge8rocddgpi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAj0p3C9PmZKMRZkvK7YgCgx7I9ZlXhBA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "20925324301-pibcrfbe1bpe472h0b8llge8rocddgpi.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:20925324301:android:cc2ddb43e94efa9443c944",
+        "android_client_info": {
+          "package_name": "com.example.africanshippingapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "20925324301-pibcrfbe1bpe472h0b8llge8rocddgpi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAj0p3C9PmZKMRZkvK7YgCgx7I9ZlXhBA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "20925324301-pibcrfbe1bpe472h0b8llge8rocddgpi.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:20925324301:android:106c8e446e4b94dd43c944",
+        "android_client_info": {
+          "package_name": "com.kevann.africanshipping25"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "20925324301-34933cn048agfgnomoiikt00t19jojp7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.kevann.africanshipping25",
+            "certificate_hash": "956dbb906097947dd3f76f669d825423b1555d86"
+          }
+        },
+        {
+          "client_id": "20925324301-jv7f5stmdn7425jgjsqeliodvjohnq5l.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.kevann.africanshipping25",
+            "certificate_hash": "88e8209d978de414cf3ef9dde6386e188454a7b8"
+          }
+        },
+        {
+          "client_id": "20925324301-pibcrfbe1bpe472h0b8llge8rocddgpi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAj0p3C9PmZKMRZkvK7YgCgx7I9ZlXhBA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "20925324301-pibcrfbe1bpe472h0b8llge8rocddgpi.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:20925324301:android:27c1ee491f0ec9e143c944",
+        "android_client_info": {
+          "package_name": "com.kevannn.tracyapartments"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "20925324301-pibcrfbe1bpe472h0b8llge8rocddgpi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAj0p3C9PmZKMRZkvK7YgCgx7I9ZlXhBA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "20925324301-pibcrfbe1bpe472h0b8llge8rocddgpi.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
